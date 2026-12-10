@@ -1,16 +1,16 @@
-## Hi there 👋
+# Fayzullo To'g'onboyev
+Tarmoq Administratori | Tashkent, Uzbekistan
 
-<!--
-**FayzulloTugonboev/FayzulloTugonboev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Haqimda
+- Profi University tizim administratori: 07.2025-11.2026
+- Oracle Certified Professional: Oracle Linux 8 System Administrator
+- O'zbekona Cisco markazi, Cisco CCNA 6.3 kursi
+- TATU, Komputer injiniringi magistranti
+- O'zbek tili, Ingliz tili (IELTS 6.5 / B2)
 
-Here are some ideas to get you started:
+## Texnologiyalar
+Cisco Packet Tracer, TCP/IP, OSI model, VLAN, STP, Static routing/RIP, ACL, NAT, DHCP, SSH/Telnet, FHRP, Port security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Aloqa
+Email: fayzulloofficial2003@gmail.com
+Telegram: @Fayzullooooooooo
